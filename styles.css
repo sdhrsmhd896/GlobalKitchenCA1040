@@ -1,0 +1,107 @@
+body {
+    font-family: "Tajawal", sans-serif;
+    background: #f7efe5;
+     margin: 0;
+    padding: 20px;
+    color: #3a2f2f;
+}
+
+h1, h2, h3, header nav a {
+    font-family: "El Messiri", sans-serif;
+}
+
+header {
+    background: #8c3f2b;
+     color: #fff7e6;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 6px solid #d4a373;
+    background-image: url('pattern.png');
+    background-size: cover;
+}
+
+ nav a {
+    margin: 0 12px;
+    color: #ffe5c4;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ffffff;
+}
+
+.page-img {
+    width: 350px;
+    display: block;
+    margin: 20px auto;
+     border: 5px solid #d4a373;
+    border-radius: 8px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 85%;
+    margin: 30px auto;
+    background: #fff7e6;
+     box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+th {
+    background: #d4a373;
+    padding: 12px;
+    color: #3a2f2f;
+    font-size: 1.2rem;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #d9c5a3;
+}
+
+ul {
+    width: 75%;
+    margin: auto;
+    background: #fff3db;
+      padding: 20px;
+    border-radius: 8px;
+    border: 2px solid #d4a373;
+}
+
+form {
+    width: 70%;
+    margin: 25px auto;
+    background: #fff3db;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #d4a373;
+}
+
+button {
+    background: #8c3f2b;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #a44f36;
+}
+
+ .error {
+    color: red;
+  font-size: 0.9rem;
+    margin: 5px 0 0 0;
+}
+
+
+#successMessage {
+     color: green;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: center;
+}
